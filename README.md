@@ -54,14 +54,3 @@ app/src/main/
    ```
 2. Open the folder in **Android Studio** and wait for Gradle to sync.
 3. Run the app on an emulator or a physical device (Android 8.0 or newer).
-
-## Testing
-
-| Test | Expected result |
-|---|---|
-| Tap each of the three images | The form opens with the matching device in the title |
-| Enter email, phone and description | The appropriate keyboards appear |
-| Change the Spinner and RadioGroup | The selected service and only one contact method are saved |
-| Pick a date and time | Both pickers open and the values appear in the form |
-| Leave a required field empty | A warning appears and the confirmation dialog doesn't open |
-| CONFIRM / CANCEL in the dialog | CONFIRM shows a Toast, CANCEL keeps the form |
