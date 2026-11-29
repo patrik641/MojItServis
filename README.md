@@ -6,9 +6,9 @@ A demo Android app for booking computer devices in for repair. The user picks a 
 
 ## Screenshots
 
-| Device selection | Booking form | Date picker | Confirmation |
-|:---:|:---:|:---:|:---:|
-| <img src="screenshots/main.png" width="200"> | <img src="screenshots/rezervacija.png" width="200"> | <img src="screenshots/datepicker.png" width="200"> | <img src="screenshots/dialog.png" width="200"> |
+| Device selection | Booking form | Date picker | Time picker | Confirmation |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="screenshots/main.png" width="180"> | <img src="screenshots/rezervacija.png" width="180"> | <img src="screenshots/datepicker.png" width="180"> | <img src="screenshots/timepicker.png" width="180"> | <img src="screenshots/dialog.png" width="180"> |
 
 ## Features
 
