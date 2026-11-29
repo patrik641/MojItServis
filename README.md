@@ -2,8 +2,6 @@
 
 A demo Android app for booking computer devices in for repair. The user picks a device, enters their contact details, describes the problem, chooses a date and time for the visit, and confirms the booking.
 
-> Built for the **Mobile Application Development (Assignment 8)** course, adapted from the *Android Developer Fundamentals* material. The app is a demo: no data is sent to a server.
-
 ## Screenshots
 
 | Device selection | Booking form | Date picker | Time picker | Confirmation |
@@ -67,7 +65,3 @@ app/src/main/
 | Pick a date and time | Both pickers open and the values appear in the form |
 | Leave a required field empty | A warning appears and the confirmation dialog doesn't open |
 | CONFIRM / CANCEL in the dialog | CONFIRM shows a Toast, CANCEL keeps the form |
-
-## Author
-
-**Patrik Beltram**
