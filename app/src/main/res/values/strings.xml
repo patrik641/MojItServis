@@ -1,0 +1,87 @@
+<resources>
+    <string name="app_name">Moj IT Servis</string>
+
+    <!-- MainActivity Strings -->
+    <string name="title_choose_device">Izberite napravo</string>
+    <string name="subtitle_choose_device">Za katero napravo potrebujete servis?</string>
+
+    <string name="device_computer">Računalnik</string>
+    <string name="desc_computer">Diagnostika, popravilo ali nadgradnja</string>
+
+    <string name="device_phone">Telefon</string>
+    <string name="desc_phone">Pregled in odprava napak</string>
+
+    <string name="device_printer">Tiskalnik</string>
+    <string name="desc_printer">Pomoč pri tiskanju in vzdrževanju</string>
+
+    <string name="title_how_it_works">Kako poteka rezervacija?</string>
+    <string name="desc_how_it_works">Izberite napravo, izpolnite obrazec in potrdite zahtevek.</string>
+
+    <!-- Content Descriptions -->
+    <string name="cd_computer_image">Slika računalnika</string>
+    <string name="cd_phone_image">Slika telefona</string>
+    <string name="cd_printer_image">Slika tiskalnika</string>
+    <string name="cd_calendar_icon">Ikona koledarja</string>
+    <string name="cd_clock_icon">Ikona ure</string>
+
+    <!-- RezervacijaActivity Strings -->
+    <string name="title_reservation_format">Rezervacija • %1$s</string>
+
+    <string name="section_contact_info">Kontaktni podatki</string>
+    <string name="subtitle_contact_info">Vnesite podatke za rezervacijo termina.</string>
+
+    <string name="label_name">IME IN PRIIMEK</string>
+    <string name="hint_name">Ana Novak</string>
+
+    <string name="label_email">E-POŠTNI NASLOV</string>
+    <string name="hint_email">ana.novak@example.si</string>
+
+    <string name="label_phone">TELEFON</string>
+    <string name="hint_phone">031 555 123</string>
+
+    <string name="label_service_type">VRSTA POSEGA</string>
+
+    <string name="label_description">OPIS TEŽAVE</string>
+    <string name="hint_description">Računalnik se ob zagonu po nekaj minutah izklopi.</string>
+
+    <string name="section_visit_time">Termin obiska</string>
+    <string name="subtitle_visit_time">Izberite datum in uro.</string>
+
+    <string name="label_date">DATUM</string>
+    <string name="hint_select_date">Izberite datum</string>
+
+    <string name="label_time">URA</string>
+    <string name="hint_select_time">Izberite uro</string>
+
+    <string name="label_contact_method">NAČIN KONTAKTA</string>
+    <string name="contact_email">E-pošta</string>
+    <string name="contact_phone_call">Telefonski klic</string>
+    <string name="contact_sms">SMS</string>
+
+    <string name="btn_submit_reservation">POTRDI REZERVACIJO</string>
+    <string name="demo_disclaimer">Opomba\nRezervacija je demonstracijska; podatki se ne pošljejo servisu.</string>
+
+    <!-- Spinner Options Array -->
+    <string-array name="array_service_types">
+        <item>Diagnostika</item>
+        <item>Popravilo</item>
+        <item>Nadgradnja</item>
+        <item>Drugo</item>
+    </string-array>
+
+    <!-- Dialogs and Toast Messages -->
+    <string name="toast_contact_method_selected">Izbran način kontakta: %1$s</string>
+    <string name="dialog_title_confirm">Potrditev zahtevka</string>
+    <string name="dialog_msg_format">%1$s • %2$s\n%3$s\n%4$s ob %5$s\nNačin kontakta: %6$s\n\nŽelite potrditi rezervacijo?</string>
+    <string name="btn_confirm">POTRDI</string>
+    <string name="btn_cancel">PREKLIČI</string>
+    <string name="toast_success">Rezervacija uspešno oddana!</string>
+
+    <!-- Validation Errors -->
+    <string name="error_required_field">Obvezno polje!</string>
+    <string name="error_invalid_email">Vnesite veljaven e-poštni naslov!</string>
+    <string name="error_select_date">Izberite datum obiska!</string>
+    <string name="error_past_date">Datum ne sme biti v preteklosti!</string>
+    <string name="error_select_time">Izberite uro obiska!</string>
+    <string name="error_select_contact">Izberite način kontakta!</string>
+</resources>
